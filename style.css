@@ -1,0 +1,426 @@
+/* ── BACKGROUND with W letterforms ─────────── */
+    .bg-wrap {
+      position: fixed;
+      inset: 0;
+      background: #4a1a35;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    /* Large decorative W letters */
+    .bg-letter {
+      position: absolute;
+      font-size: 520px;
+      font-weight: 900;
+      color: rgba(90, 30, 60, 0.55);
+      line-height: 1;
+      user-select: none;
+      pointer-events: none;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .bg-letter-left {
+      left: -120px;
+      top: -60px;
+    }
+
+    .bg-letter-right {
+      right: -80px;
+      top: -60px;
+    }
+
+    /* ── NAVBAR ─────────────────────────────────── */
+    nav {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 60px;
+      height: 52px;
+      background: rgba(55, 18, 42, 0.92);
+      backdrop-filter: blur(6px);
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+    }
+
+    .logo-dot {
+      width: 12px;
+      height: 12px;
+      background: #FF6B35;
+      border-radius: 50%;
+    }
+
+    .logo-text {
+      font-size: 17px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 0.2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: rgba(255,255,255,0.88);
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .nav-links .resources {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links .resources::after {
+      content: '∨';
+      font-size: 10px;
+      opacity: 0.7;
+    }
+
+    .btn-get-started-nav {
+      background: #fff;
+      color: #111;
+      border: none;
+      border-radius: 6px;
+      padding: 8px 22px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    /* ── HERO ─────────────────────────────────── */
+    .hero {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 52px;
+      padding-bottom: 0;
+      min-height: calc(100vh - 52px);
+    }
+
+    .hero-title {
+      font-size: 56px;
+      font-weight: 900;
+      color: #FF6B35;
+      text-align: center;
+      letter-spacing: -0.5px;
+      line-height: 1.05;
+      margin-bottom: 14px;
+      margin-top: 28px;
+      text-transform: uppercase;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: rgba(255,255,255,0.82);
+      text-align: center;
+      margin-bottom: 26px;
+      font-weight: 400;
+      max-width: 520px;
+    }
+
+    .btn-get-started-hero {
+      display: inline-block;
+      background: #fff;
+      color: #111;
+      border: none;
+      border-radius: 8px;
+      padding: 11px 36px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      margin-bottom: 38px;
+    }
+
+    /* ── PHONE MOCKUP ─────────────────────────── */
+    .phone-wrap {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+    }
+
+    .phone-frame {
+      width: 210px;
+      background: #f8f0f4;
+      border-radius: 36px;
+      box-shadow:
+        0 0 0 1.5px rgba(255,255,255,0.18),
+        0 32px 100px rgba(0,0,0,0.55),
+        0 8px 24px rgba(0,0,0,0.3);
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Status bar */
+    .phone-status {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 16px 4px;
+      background: #f8f0f4;
+    }
+
+    .status-time {
+      font-size: 11px;
+      font-weight: 700;
+      color: #222;
+    }
+
+    .status-icons {
+      font-size: 10px;
+      color: #444;
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+
+    /* Search bar */
+    .phone-search {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      background: #fff;
+      border-radius: 10px;
+      padding: 7px 10px;
+      margin: 6px 12px 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+
+    .search-avatar {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FF6B35, #c94b1a);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10px;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .search-input-fake {
+      flex: 1;
+      font-size: 9.5px;
+      color: #aaa;
+    }
+
+    .search-icons {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 12px;
+      color: #888;
+    }
+
+    /* Balance area */
+    .phone-balance {
+      text-align: center;
+      padding: 0 12px 6px;
+    }
+
+    .hi-text {
+      font-size: 12px;
+      color: #555;
+      font-weight: 500;
+      margin-bottom: 2px;
+    }
+
+    .balance-amount {
+      font-size: 22px;
+      font-weight: 800;
+      color: #111;
+      letter-spacing: -0.5px;
+    }
+
+    .balance-eye {
+      font-size: 11px;
+      color: #aaa;
+      margin-left: 4px;
+    }
+
+    /* Quick actions row */
+    .quick-actions {
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 16px 6px;
+      border-top: 1px solid rgba(0,0,0,0.06);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      margin-bottom: 0;
+    }
+
+    .quick-action {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .qa-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: #f3e8ef;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .qa-label {
+      font-size: 8px;
+      color: #555;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    /* Divider line (orange) */
+    .phone-divider {
+      height: 3px;
+      background: linear-gradient(90deg, #FF6B35, #e8511a);
+      margin: 8px 12px;
+      border-radius: 2px;
+    }
+
+    /* Feature grid */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding: 4px 12px 8px;
+    }
+
+    .feature-item {
+      background: #fff;
+      border-radius: 12px;
+      padding: 10px 6px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    }
+
+    .feature-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .feature-label {
+      font-size: 7.5px;
+      color: #444;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* More to Love */
+    .more-section {
+      padding: 6px 12px 0;
+    }
+
+    .more-title {
+      font-size: 9px;
+      font-weight: 700;
+      color: #222;
+      margin-bottom: 6px;
+    }
+
+    .more-cards {
+      display: flex;
+      gap: 6px;
+      overflow: hidden;
+    }
+
+    .more-card {
+      border-radius: 10px;
+      overflow: hidden;
+      min-width: 68px;
+      height: 60px;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .more-card-storm {
+      background: #1a1a2e;
+      display: flex;
+      flex-direction: column;
+      padding: 7px 8px;
+      gap: 3px;
+    }
+
+    .more-card-title {
+      font-size: 7.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .storm-icon {
+      font-size: 18px;
+      color: #f0c020;
+    }
+
+    .more-card-mtag {
+      background: #2a2a2a;
+      display: flex;
+      flex-direction: column;
+      padding: 7px 8px;
+      gap: 3px;
+    }
+
+    .mtag-icon {
+      font-size: 18px;
+    }
+
+    .more-card-pink {
+      background: #f0d0d8;
+      min-width: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Bottom nav bar */
+    .phone-bottom-nav {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 8px 16px 12px;
+      border-top: 1px solid rgba(0,0,0,0.07);
+      margin-top: 6px;
+      background: #f8f0f4;
+    }
+
+    .bottom-nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 16px;
+      color: #888;
+    }
+
+    .bottom-nav-item.active {
+      color: #FF6B35;
+    }

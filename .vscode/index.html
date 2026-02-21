@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ══ TOP NAVBAR ══ -->
+<header class="navbar">
+
+  <!-- Logo -->
+  <div class="nav-logo">
+    <svg width="58" height="35" viewBox="0 0 58 35" fill="none">
+      <text x="0" y="24" font-size="24" font-weight="900" fill="white" font-family="Arial Black,Arial,sans-serif">amazon</text>
+      <path d="M4 30 Q29 40 54 30" stroke="#FF9900" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M50 27 L54 30 L50 33" stroke="#FF9900" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <!-- Deliver to -->
+  <div class="nav-deliver">
+    <span class="nd-top">Deliver to</span>
+    <span class="nd-bot">📍 Pakistan</span>
+  </div>
+
+  <!-- Search -->
+  <div class="nav-search">
+    <select class="ns-cat"><option>All</option><option>Electronics</option><option>Books</option><option>Clothing</option></select>
+    <input class="ns-input" type="text" placeholder="Search Amazon"/>
+    <button class="ns-btn">🔍</button>
+  </div>
+
+  <!-- Language -->
+  <div class="nav-lang">🇺🇸 EN▾</div>
+
+  <!-- Account -->
+  <div class="nav-account">
+    <span class="na-top">Hello, sign in</span>
+    <span class="na-bot">Account &amp; Lists ▾</span>
+  </div>
+
+  <!-- Returns -->
+  <div class="nav-returns">
+    <span class="nr-top">Returns</span>
+    <span class="nr-bot">&amp; Orders</span>
+  </div>
+
+  <!-- Cart -->
+  <div class="nav-cart">
+    <span class="cart-count">0</span>
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="white">
+      <path d="M4 4h3l4 16h14l2-10H9" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="13" cy="24" r="2" fill="white"/>
+      <circle cx="23" cy="24" r="2" fill="white"/>
+    </svg>
+    <span class="cart-label">Cart</span>
+  </div>
+</header>
+
+<!-- ══ SUBNAV ══ -->
+<nav class="subnav">
+  <div class="sn-item bold">☰ All</div>
+  <div class="sn-item">Today's Deals</div>
+  <div class="sn-item">Prime Video</div>
+  <div class="sn-item">Registry</div>
+  <div class="sn-item">Gift Cards</div>
+  <div class="sn-item">Customer Service</div>
+  <div class="sn-item">Sell</div>
+</nav>
+
+<!-- ══ HERO BANNER ══ -->
+<div class="hero">
+  <div class="hero-arrow left">&#8249;</div>
+
+  <!-- Left: Red Handbag + necklace -->
+  <div class="hero-left-img">
+    <svg width="180" height="248" viewBox="0 0 180 248" fill="none">
+      <!-- Gold heart necklace -->
+      <ellipse cx="90" cy="52" rx="34" ry="6" stroke="#D4A017" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+      <circle cx="70" cy="26" r="7" fill="#D4A017"/>
+      <circle cx="83" cy="20" r="6" fill="#D4A017"/>
+      <circle cx="97" cy="20" r="6" fill="#D4A017"/>
+      <circle cx="110" cy="26" r="7" fill="#D4A017"/>
+      <text x="77" y="28" font-size="9" fill="#CC1111">♥</text>
+      <text x="63" y="32" font-size="8" fill="#CC1111">♥</text>
+      <text x="101" y="32" font-size="8" fill="#CC1111">♥</text>
+      <!-- Bag body -->
+      <rect x="22" y="82" width="136" height="138" rx="10" fill="#CC1111"/>
+      <!-- Flap -->
+      <path d="M22 82 Q90 45 158 82" fill="#AA0A0A"/>
+      <rect x="22" y="80" width="136" height="16" rx="5" fill="#AA0A0A"/>
+      <!-- Straps -->
+      <path d="M44 80 Q34 36 58 22" stroke="#8B0000" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <path d="M136 80 Q146 36 122 22" stroke="#8B0000" stroke-width="9" stroke-linecap="round" fill="none"/>
+      <!-- Clasp -->
+      <rect x="72" y="132" width="36" height="24" rx="5" fill="#D4A017" stroke="#B8860B" stroke-width="1.5"/>
+      <rect x="80" y="139" width="20" height="10" rx="3" fill="#B8860B"/>
+      <!-- Bag stitching -->
+      <rect x="26" y="86" width="128" height="130" rx="7" stroke="#AA0A0A" stroke-width="1" fill="none"/>
+    </svg>
+  </div>
+
+  <!-- Center text -->
+  <div class="hero-center">
+    <div class="hero-eyebrow">International Women's Day</div>
+    <div class="hero-title">Shop gifts for her<br>under USD 50</div>
+  </div>
+
+  <!-- Right: Headphones + Sweater + Compact + Lipstick -->
+  <div class="hero-right-img">
+    <!-- Gold Headphones -->
+    <svg width="180" height="240" viewBox="0 0 180 240" fill="none">
+      <path d="M28 140 Q28 30 152 30" stroke="#C8972A" stroke-width="20" stroke-linecap="round" fill="none"/>
+      <path d="M28 140 Q28 30 152 30" stroke="#E8B84B" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <ellipse cx="28" cy="152" rx="30" ry="42" fill="#C8972A"/>
+      <ellipse cx="28" cy="152" rx="22" ry="31" fill="#B8852A"/>
+      <ellipse cx="28" cy="152" rx="14" ry="20" fill="#8B6520"/>
+      <ellipse cx="152" cy="126" rx="30" ry="42" fill="#C8972A"/>
+      <ellipse cx="152" cy="126" rx="22" ry="31" fill="#B8852A"/>
+      <ellipse cx="152" cy="126" rx="14" ry="20" fill="#8B6520"/>
+    </svg>
+
+    <!-- Red Sweater -->
+    <svg width="155" height="235" viewBox="0 0 155 235" fill="none">
+      <path d="M32 72 L10 95 L28 108 L36 92 L36 215 L119 215 L119 92 L127 108 L145 95 L123 72 Q100 50 78 48 Q55 50 32 72Z" fill="#CC1111"/>
+      <path d="M54 72 Q78 52 102 72 L102 46 Q78 26 54 46Z" fill="#AA0808"/>
+      <ellipse cx="78" cy="46" rx="28" ry="14" fill="#AA0808"/>
+      <line x1="58" y1="46" x2="58" y2="70" stroke="#990808" stroke-width="2"/>
+      <line x1="68" y1="42" x2="68" y2="70" stroke="#990808" stroke-width="2"/>
+      <line x1="78" y1="40" x2="78" y2="70" stroke="#990808" stroke-width="2"/>
+      <line x1="88" y1="42" x2="88" y2="70" stroke="#990808" stroke-width="2"/>
+      <line x1="98" y1="46" x2="98" y2="70" stroke="#990808" stroke-width="2"/>
+      <line x1="12" y1="97" x2="34" y2="97" stroke="#AA0808" stroke-width="2"/>
+      <line x1="121" y1="97" x2="143" y2="97" stroke="#AA0808" stroke-width="2"/>
+    </svg>
+
+    <!-- Compact -->
+    <svg width="105" height="105" viewBox="0 0 105 105" style="margin-bottom:110px;">
+      <ellipse cx="52" cy="52" rx="48" ry="48" fill="#e0e0e0" stroke="#bbb" stroke-width="2"/>
+      <ellipse cx="52" cy="52" rx="40" ry="40" fill="#ccc"/>
+      <ellipse cx="52" cy="52" rx="30" ry="30" fill="#c0c0c8"/>
+      <line x1="52" y1="28" x2="52" y2="76" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+      <line x1="28" y1="52" x2="76" y2="52" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+      <line x1="35" y1="35" x2="69" y2="69" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+      <line x1="69" y1="35" x2="35" y2="69" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+      <defs>
+        <radialGradient id="cg" cx="38%" cy="38%">
+          <stop offset="0%" stop-color="#f5f5f5"/>
+          <stop offset="100%" stop-color="#909098"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="52" cy="52" rx="22" ry="22" fill="url(#cg)"/>
+    </svg>
+
+    <!-- Lipstick -->
+    <svg width="52" height="145" viewBox="0 0 52 145" style="margin-bottom:10px;">
+      <path d="M15 62 Q15 40 26 28 Q37 40 37 62Z" fill="#CC1111"/>
+      <rect x="13" y="57" width="26" height="10" rx="1" fill="#AA0808"/>
+      <rect x="11" y="67" width="30" height="42" rx="3" fill="#999"/>
+      <rect x="9" y="106" width="34" height="36" rx="4" fill="#c0c0c0"/>
+      <line x1="9" y1="112" x2="43" y2="112" stroke="#aaa" stroke-width="1.5"/>
+      <line x1="9" y1="118" x2="43" y2="118" stroke="#aaa" stroke-width="1"/>
+      <rect x="9" y="138" width="34" height="5" rx="2" fill="#b0b0b0"/>
+    </svg>
+  </div>
+
+  <div class="hero-arrow right">&#8250;</div>
+</div>
+
+<!-- ══ PRODUCT GRID ══ -->
+<main class="product-section">
+
+  <!-- Card 1: Home Essentials -->
+  <div class="pcard">
+    <div class="pcard-title">Shop for your home essentials</div>
+    <div class="pgrid">
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#e0f0f8,#c8e4f0)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <rect x="8" y="42" width="30" height="32" rx="4" fill="#7ec8e3" stroke="#5aa8cc" stroke-width="1.5"/>
+            <rect x="13" y="46" width="20" height="4" fill="#5aa8cc"/>
+            <line x1="58" y1="8" x2="42" y2="58" stroke="#8B7355" stroke-width="3" stroke-linecap="round"/>
+            <ellipse cx="42" cy="60" rx="12" ry="5" fill="#aaddaa"/>
+            <rect x="45" y="28" width="24" height="18" rx="2" fill="#aed6f1" stroke="#7fb3d3" stroke-width="1"/>
+            <line x1="45" y1="33" x2="69" y2="33" stroke="#7fb3d3" stroke-width="1"/>
+            <line x1="45" y1="38" x2="69" y2="38" stroke="#7fb3d3" stroke-width="1"/>
+          </svg>
+        </div>
+        <span class="plabel">Cleaning Tools</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#f5f5f5,#e0e0e0)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <rect x="16" y="12" width="54" height="62" rx="3" fill="#f8f8f8" stroke="#ddd" stroke-width="1.5"/>
+            <rect x="20" y="15" width="46" height="16" rx="2" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="20" y="34" width="46" height="16" rx="2" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+            <rect x="20" y="53" width="46" height="16" rx="2" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+            <circle cx="43" cy="23" r="3" fill="#bbb"/>
+            <circle cx="43" cy="42" r="3" fill="#bbb"/>
+            <circle cx="43" cy="61" r="3" fill="#bbb"/>
+          </svg>
+        </div>
+        <span class="plabel">Home Storage</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <path d="M32 75 Q30 54 34 37 Q36 30 43 30 Q50 30 52 37 Q56 54 54 75Z" fill="#90caf9"/>
+            <line x1="43" y1="30" x2="43" y2="12" stroke="#4CAF50" stroke-width="2.5"/>
+            <ellipse cx="30" cy="18" rx="13" ry="9" fill="#66BB6A" transform="rotate(-30 30 18)"/>
+            <ellipse cx="56" cy="16" rx="13" ry="9" fill="#4CAF50" transform="rotate(30 56 16)"/>
+            <ellipse cx="43" cy="10" rx="11" ry="8" fill="#81C784"/>
+            <rect x="10" y="75" width="65" height="5" rx="1" fill="#c8a96e"/>
+          </svg>
+        </div>
+        <span class="plabel">Home Decor</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#fce4ec,#f8bbd0)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <rect x="8" y="48" width="69" height="27" rx="3" fill="#f8bbd0"/>
+            <rect x="12" y="40" width="27" height="20" rx="4" fill="#fff" stroke="#f4a1c0" stroke-width="1"/>
+            <rect x="46" y="40" width="27" height="20" rx="4" fill="#fff" stroke="#f4a1c0" stroke-width="1"/>
+            <path d="M8 58 Q42 52 77 58" stroke="#f48fb1" stroke-width="2" fill="none"/>
+            <rect x="6" y="34" width="73" height="14" rx="4" fill="#e57373"/>
+            <rect x="12" y="72" width="7" height="11" rx="2" fill="#c8a96e"/>
+            <rect x="66" y="72" width="7" height="11" rx="2" fill="#c8a96e"/>
+          </svg>
+        </div>
+        <span class="plabel">Bedding</span>
+      </div>
+    </div>
+    <a class="see-more" href="#">See more</a>
+  </div>
+
+  <!-- Card 2: Gaming -->
+  <div class="pcard">
+    <div class="pcard-title">Get your game on</div>
+    <div class="gaming-img">
+      <svg width="240" height="258" viewBox="0 0 240 258" fill="none">
+        <!-- Speed lines -->
+        <line x1="0" y1="129" x2="240" y2="129" stroke="rgba(255,100,0,0.3)" stroke-width="44"/>
+        <line x1="0" y1="85" x2="240" y2="85" stroke="rgba(200,0,200,0.2)" stroke-width="22"/>
+        <line x1="0" y1="172" x2="240" y2="172" stroke="rgba(255,50,0,0.2)" stroke-width="26"/>
+        <!-- PC Tower -->
+        <rect x="65" y="24" width="86" height="162" rx="9" fill="#1a1a1a"/>
+        <rect x="69" y="28" width="78" height="154" rx="7" fill="#0d0d0d"/>
+        <!-- Fan 1 -->
+        <circle cx="108" cy="84" r="26" fill="#0d0d0d" stroke="#222" stroke-width="2"/>
+        <circle cx="108" cy="84" r="20" fill="#050505"/>
+        <path d="M108 64 Q116 74 108 84 Q100 74 108 64Z" fill="#FF0040" opacity="0.9"/>
+        <path d="M128 84 Q118 92 108 84 Q118 76 128 84Z" fill="#00FF80" opacity="0.9"/>
+        <path d="M108 104 Q100 94 108 84 Q116 94 108 104Z" fill="#0040FF" opacity="0.9"/>
+        <path d="M88 84 Q98 76 108 84 Q98 92 88 84Z" fill="#FF8000" opacity="0.9"/>
+        <circle cx="108" cy="84" r="6" fill="#333"/>
+        <!-- Fan 2 -->
+        <circle cx="108" cy="145" r="22" fill="#0d0d0d" stroke="#222" stroke-width="2"/>
+        <circle cx="108" cy="145" r="16" fill="#050505"/>
+        <path d="M108 127 Q116 136 108 145 Q100 136 108 127Z" fill="#00BFFF" opacity="0.9"/>
+        <path d="M126 145 Q117 153 108 145 Q117 137 126 145Z" fill="#FF00FF" opacity="0.9"/>
+        <path d="M108 163 Q100 154 108 145 Q116 154 108 163Z" fill="#FFFF00" opacity="0.9"/>
+        <path d="M90 145 Q99 137 108 145 Q99 153 90 145Z" fill="#00FF00" opacity="0.9"/>
+        <circle cx="108" cy="145" r="5" fill="#333"/>
+        <!-- Power btn -->
+        <circle cx="108" cy="176" r="7" fill="#333" stroke="#555" stroke-width="1"/>
+        <circle cx="108" cy="176" r="3.5" fill="#00ff80" opacity="0.8"/>
+        <!-- RGB strip -->
+        <defs>
+          <linearGradient id="rgb" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FF0040"/>
+            <stop offset="33%" stop-color="#00FF80"/>
+            <stop offset="66%" stop-color="#0040FF"/>
+            <stop offset="100%" stop-color="#FF8000"/>
+          </linearGradient>
+        </defs>
+        <rect x="146" y="34" width="5" height="142" rx="2" fill="url(#rgb)"/>
+        <!-- Controller -->
+        <path d="M52 210 Q30 202 28 224 Q28 240 44 240 L64 228Z" fill="#e8e8e8"/>
+        <path d="M164 210 Q186 202 188 224 Q188 240 172 240 L152 228Z" fill="#e8e8e8"/>
+        <path d="M64 216 Q108 204 152 216 L157 234 Q108 245 59 234Z" fill="#ddd"/>
+        <circle cx="146" cy="220" r="4.5" fill="#ee82ee"/>
+        <circle cx="155" cy="227" r="4.5" fill="#FF6347"/>
+        <circle cx="137" cy="227" r="4.5" fill="#40E0D0"/>
+        <circle cx="146" cy="234" r="4.5" fill="#90EE90"/>
+        <rect x="66" y="222" width="5" height="15" rx="1" fill="#bbb"/>
+        <rect x="61" y="226" width="15" height="5" rx="1" fill="#bbb"/>
+        <circle cx="87" cy="230" r="7" fill="#999"/>
+        <circle cx="127" cy="230" r="7" fill="#999"/>
+        <circle cx="103" cy="220" r="3" fill="#bbb"/>
+        <circle cx="111" cy="220" r="3" fill="#bbb"/>
+      </svg>
+    </div>
+    <a class="see-more" href="#">See more</a>
+  </div>
+
+  <!-- Card 3: New Home Arrivals -->
+  <div class="pcard">
+    <div class="pcard-title">New home arrivals under $50</div>
+    <div class="pgrid">
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#e3f2fd,#bbdefb)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <ellipse cx="43" cy="66" rx="30" ry="11" fill="#7bb8d4"/>
+            <path d="M13 66 Q13 30 43 30 Q73 30 73 66Z" fill="#87CEEB"/>
+            <ellipse cx="43" cy="30" rx="30" ry="11" fill="#5b9ec9"/>
+            <ellipse cx="43" cy="26" rx="28" ry="9" fill="#87CEEB" stroke="#5b9ec9" stroke-width="1.5"/>
+            <circle cx="43" cy="19" r="5" fill="#5b9ec9"/>
+            <rect x="5" y="48" width="12" height="7" rx="3" fill="#5b9ec9"/>
+            <rect x="68" y="48" width="12" height="7" rx="3" fill="#5b9ec9"/>
+          </svg>
+        </div>
+        <span class="plabel">Kitchen & Dining</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#ffebee,#ffcdd2)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <rect x="8" y="26" width="28" height="42" rx="3" fill="#e53935"/>
+            <ellipse cx="22" cy="26" rx="14" ry="6" fill="#c62828"/>
+            <rect x="46" y="34" width="28" height="34" rx="3" fill="#d32f2f"/>
+            <ellipse cx="60" cy="34" rx="14" ry="6" fill="#b71c1c"/>
+            <rect x="11" y="34" width="22" height="20" rx="1" fill="#fff" opacity="0.8"/>
+            <rect x="49" y="42" width="22" height="18" rx="1" fill="#fff" opacity="0.8"/>
+            <path d="M13 26 Q22 16 31 26" stroke="#b71c1c" stroke-width="2" fill="none"/>
+            <path d="M51 34 Q60 24 69 34" stroke="#b71c1c" stroke-width="2" fill="none"/>
+          </svg>
+        </div>
+        <span class="plabel">Home Improvement</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#fff8e1,#ffe082)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <circle cx="43" cy="43" r="32" fill="#D4A017" stroke="#B8860B" stroke-width="2"/>
+            <g stroke="#D4A017" stroke-width="3" stroke-linecap="round">
+              <line x1="43" y1="6" x2="43" y2="16"/>
+              <line x1="43" y1="70" x2="43" y2="80"/>
+              <line x1="6" y1="43" x2="16" y2="43"/>
+              <line x1="70" y1="43" x2="80" y2="43"/>
+              <line x1="16" y1="16" x2="23" y2="23"/>
+              <line x1="63" y1="63" x2="70" y2="70"/>
+              <line x1="70" y1="16" x2="63" y2="23"/>
+              <line x1="23" y1="63" x2="16" y2="70"/>
+            </g>
+            <circle cx="43" cy="43" r="22" fill="#e8e0d0"/>
+            <defs>
+              <radialGradient id="mg" cx="35%" cy="35%">
+                <stop offset="0%" stop-color="#f5f0e8"/>
+                <stop offset="100%" stop-color="#c8c0b0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="43" cy="43" r="19" fill="url(#mg)"/>
+          </svg>
+        </div>
+        <span class="plabel">Décor</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#e8eaf6,#c5cae9)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <rect x="8" y="24" width="69" height="44" rx="9" fill="#c5cae9"/>
+            <line x1="8" y1="35" x2="77" y2="35" stroke="#9fa8da" stroke-width="1.5"/>
+            <line x1="8" y1="46" x2="77" y2="46" stroke="#9fa8da" stroke-width="1.5"/>
+            <line x1="8" y1="57" x2="77" y2="57" stroke="#9fa8da" stroke-width="1.5"/>
+            <line x1="24" y1="24" x2="24" y2="68" stroke="#9fa8da" stroke-width="1.5"/>
+            <line x1="43" y1="24" x2="43" y2="68" stroke="#9fa8da" stroke-width="1.5"/>
+            <line x1="61" y1="24" x2="61" y2="68" stroke="#9fa8da" stroke-width="1.5"/>
+            <rect x="24" y="35" width="19" height="11" fill="#7986cb" opacity="0.4"/>
+            <rect x="43" y="46" width="18" height="11" fill="#7986cb" opacity="0.4"/>
+            <rect x="8" y="46" width="16" height="11" fill="#7986cb" opacity="0.4"/>
+            <rect x="61" y="35" width="16" height="11" fill="#7986cb" opacity="0.4"/>
+          </svg>
+        </div>
+        <span class="plabel">Bedding & Bath</span>
+      </div>
+    </div>
+    <a class="see-more" href="#">See more</a>
+  </div>
+
+  <!-- Card 4: Fashion -->
+  <div class="pcard">
+    <div class="pcard-title">Shop Fashion for less</div>
+    <div class="pgrid">
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#e3f2fd,#90caf9)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <path d="M16 18 L30 18 L37 60 L30 65 L21 60Z" fill="#1565C0"/>
+            <path d="M46 18 L60 18 L62 60 L54 65 L47 60Z" fill="#1976D2"/>
+            <rect x="16" y="14" width="46" height="8" rx="2" fill="#0D47A1"/>
+            <rect x="16" y="12" width="46" height="5" rx="1" fill="#0D47A1"/>
+            <path d="M19 21 Q23 28 29 21" stroke="#1976D2" stroke-width="1.5" fill="none"/>
+            <path d="M53 21 Q57 28 61 21" stroke="#1565C0" stroke-width="1.5" fill="none"/>
+            <line x1="38" y1="14" x2="38" y2="62" stroke="#FFD54F" stroke-width="1" stroke-dasharray="3 2"/>
+          </svg>
+        </div>
+        <span class="plabel">Jeans under $50</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#f3e5f5,#ce93d8)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <path d="M22 28 L10 42 L22 48 L27 38 L27 74 L58 74 L58 38 L63 48 L75 42 L63 28 Q52 20 43 20 Q34 20 22 28Z" fill="#CE93D8"/>
+            <path d="M35 28 Q43 34 51 28 L43 20Z" fill="#BA68C8"/>
+            <path d="M35 28 Q43 36 51 28" stroke="#9C27B0" stroke-width="1.5" fill="none"/>
+            <circle cx="36" cy="48" r="2.5" fill="#9C27B0" opacity="0.5"/>
+            <circle cx="50" cy="48" r="2.5" fill="#9C27B0" opacity="0.5"/>
+            <circle cx="36" cy="60" r="2.5" fill="#9C27B0" opacity="0.5"/>
+            <circle cx="50" cy="60" r="2.5" fill="#9C27B0" opacity="0.5"/>
+            <circle cx="43" cy="54" r="2.5" fill="#9C27B0" opacity="0.5"/>
+          </svg>
+        </div>
+        <span class="plabel">Tops under $25</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#fff3e0,#ffcc80)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <line x1="43" y1="7" x2="43" y2="14" stroke="#888" stroke-width="2"/>
+            <path d="M22 26 Q43 16 64 26" stroke="#aaa" stroke-width="2" fill="none"/>
+            <path d="M30 26 L24 76 L61 76 L55 26 Q51 23 43 23 Q35 23 30 26Z" fill="#E6982A"/>
+            <path d="M34 23 L30 10" stroke="#c8820a" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M52 23 L56 10" stroke="#c8820a" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M24 76 Q43 82 61 76" stroke="#c8820a" stroke-width="2" fill="none"/>
+            <line x1="33" y1="37" x2="52" y2="37" stroke="#c8820a" stroke-width="1" opacity="0.5"/>
+            <line x1="31" y1="49" x2="54" y2="49" stroke="#c8820a" stroke-width="1" opacity="0.5"/>
+            <line x1="29" y1="61" x2="56" y2="61" stroke="#c8820a" stroke-width="1" opacity="0.5"/>
+          </svg>
+        </div>
+        <span class="plabel">Dresses under $30</span>
+      </div>
+      <div class="pitem">
+        <div class="pimg" style="background:linear-gradient(135deg,#fbe9e7,#ffccbc)">
+          <svg width="85" height="85" viewBox="0 0 85 85">
+            <path d="M20 74 Q18 60 20 44 L32 40 L32 58 Q46 52 65 58 Q72 64 69 74Z" fill="#d7c4b0"/>
+            <rect x="20" y="25" width="15" height="22" rx="3" fill="#c8b09a"/>
+            <path d="M18 74 Q42 81 70 74 L69 78 Q42 85 19 78Z" fill="#888"/>
+            <rect x="18" y="70" width="9" height="11" rx="2" fill="#777"/>
+            <line x1="22" y1="37" x2="33" y2="37" stroke="#b09080" stroke-width="1.5"/>
+            <line x1="22" y1="43" x2="33" y2="43" stroke="#b09080" stroke-width="1.5"/>
+            <line x1="28" y1="25" x2="28" y2="59" stroke="#999" stroke-width="1" stroke-dasharray="2 2"/>
+          </svg>
+        </div>
+        <span class="plabel">Shoes under $50</span>
+      </div>
+    </div>
+    <a class="see-more" href="#">See more</a>
+  </div>
+
+</main>
+
+<!-- ══ SIGN IN BANNER ══ -->
+<div class="signin-banner">
+  <button class="signin-btn">Sign In</button>
+  <div class="signin-new">New customer? <a href="#">Start here.</a></div>
+</div>
+
+<!-- ══ BACK TO TOP ══ -->
+<div class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top</div>
+
+<!-- ══ FOOTER LINKS ══ -->
+<div class="footer-links">
+  <div class="fl-col">
+    <div class="fl-title">Get to Know Us</div>
+    <ul>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">Blog</a></li>
+      <li><a href="#">About Amazon</a></li>
+      <li><a href="#">Investor Relations</a></li>
+      <li><a href="#">Amazon Devices</a></li>
+      <li><a href="#">Amazon Science</a></li>
+    </ul>
+  </div>
+  <div class="fl-col">
+    <div class="fl-title">Make Money with Us</div>
+    <ul>
+      <li><a href="#">Sell products on Amazon</a></li>
+      <li><a href="#">Sell on Amazon Business</a></li>
+      <li><a href="#">Sell apps on Amazon</a></li>
+      <li><a href="#">Become an Affiliate</a></li>
+      <li><a href="#">Advertise Your Products</a></li>
+      <li><a href="#">Self-Publish with Us</a></li>
+      <li><a href="#">Host an Amazon Hub</a></li>
+      <li><a href="#">› See More Make Money with Us</a></li>
+    </ul>
+  </div>
+  <div class="fl-col">
+    <div class="fl-title">Amazon Payment Products</div>
+    <ul>
+      <li><a href="#">Amazon Business Card</a></li>
+      <li><a href="#">Shop with Points</a></li>
+      <li><a href="#">Reload Your Balance</a></li>
+      <li><a href="#">Amazon Currency Converter</a></li>
+    </ul>
+  </div>
+  <div class="fl-col">
+    <div class="fl-title">Let Us Help You</div>
+    <ul>
+      <li><a href="#">Amazon and COVID-19</a></li>
+      <li><a href="#">Your Account</a></li>
+      <li><a href="#">Your Orders</a></li>
+      <li><a href="#">Shipping Rates & Policies</a></li>
+      <li><a href="#">Returns & Replacements</a></li>
+      <li><a href="#">Manage Your Content and Devices</a></li>
+      <li><a href="#">Help</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ══ FOOTER LOGO + SETTINGS ══ -->
+<div class="footer-logo-bar">
+  <svg width="60" height="36" viewBox="0 0 60 36" fill="none">
+    <text x="0" y="24" font-size="24" font-weight="900" fill="white" font-family="Arial Black,Arial,sans-serif">amazon</text>
+    <path d="M4 30 Q30 42 56 30" stroke="#FF9900" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M52 27 L56 30 L52 33" stroke="#FF9900" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="footer-select">🌐 English ▾</div>
+  <div class="footer-select">₨ PKR · Pakistani Rupee ▾</div>
+  <div class="footer-select">🇺🇸 United States ▾</div>
+</div>
+
+<!-- ══ FOOTER BRANDS ══ -->
+<div class="footer-brands">
+  <div class="fb-item"><span class="fb-name">Amazon Music</span><span class="fb-desc">Stream millions of songs</span></div>
+  <div class="fb-item"><span class="fb-name">Amazon Ads</span><span class="fb-desc">Reach customers wherever they spend their time</span></div>
+  <div class="fb-item"><span class="fb-name">6pm</span><span class="fb-desc">Score deals on fashion brands</span></div>
+  <div class="fb-item"><span class="fb-name">AbeBooks</span><span class="fb-desc">Books, art & collectibles</span></div>
+  <div class="fb-item"><span class="fb-name">ACX</span><span class="fb-desc">Audiobook Publishing Made Easy</span></div>
+  <div class="fb-item"><span class="fb-name">Sell on Amazon</span><span class="fb-desc">Start a Selling Account</span></div>
+  <div class="fb-item"><span class="fb-name">Veeqo</span><span class="fb-desc">Shipping Software Inventory Management</span></div>
+  <div class="fb-item"><span class="fb-name">Amazon Business</span><span class="fb-desc">Everything For Your Business</span></div>
+  <div class="fb-item"><span class="fb-name">AmazonGlobal</span><span class="fb-desc">Ship Orders Internationally</span></div>
+  <div class="fb-item"><span class="fb-name">Home Services</span><span class="fb-desc">Experienced Pros Happiness Guarantee</span></div>
+  <div class="fb-item"><span class="fb-name">Amazon Web Services</span><span class="fb-desc">Scalable Cloud Computing Services</span></div>
+  <div class="fb-item"><span class="fb-name">Audible</span><span class="fb-desc">Listen to Books & Original Audio Performances</span></div>
+  <div class="fb-item"><span class="fb-name">Box Office Mojo</span><span class="fb-desc">Find Movie Box Office Data</span></div>
+  <div class="fb-item"><span class="fb-name">Goodreads</span><span class="fb-desc">Book reviews & recommendations</span></div>
+  <div class="fb-item"><span class="fb-name">IMDb</span><span class="fb-desc">Movies, TV & Celebrities</span></div>
+  <div class="fb-item"><span class="fb-name">IMDbPro</span><span class="fb-desc">Get Info Entertainment Professionals Need</span></div>
+  <div class="fb-item"><span class="fb-name">Kindle Direct Publishing</span><span class="fb-desc">Indie Digital & Print Publishing Made Easy</span></div>
+  <div class="fb-item"><span class="fb-name">Prime Video Direct</span><span class="fb-desc">Video Distribution Made Easy</span></div>
+  <div class="fb-item"><span class="fb-name">Shopbop</span><span class="fb-desc">Designer Fashion Brands</span></div>
+  <div class="fb-item"><span class="fb-name">Woot!</span><span class="fb-desc">Deals and Shenanigans</span></div>
+  <div class="fb-item"><span class="fb-name">Zappos</span><span class="fb-desc">Shoes & Clothing</span></div>
+  <div class="fb-item"><span class="fb-name">Ring</span><span class="fb-desc">Smart Home Security Systems</span></div>
+  <div class="fb-item"><span class="fb-name">eero WiFi</span><span class="fb-desc">Stream 4K Video in Every Room</span></div>
+  <div class="fb-item"><span class="fb-name">Blink</span><span class="fb-desc">Smart Security for Every Home</span></div>
+  <div class="fb-item"><span class="fb-name">Neighbors App</span><span class="fb-desc">Real-Time Crime & Safety Alerts</span></div>
+  <div class="fb-item"><span class="fb-name">Amazon Subscription Boxes</span><span class="fb-desc">Top subscription boxes – right to your door</span></div>
+  <div class="fb-item"><span class="fb-name">PillPack</span><span class="fb-desc">Pharmacy Simplified</span></div>
+</div>
+
+<!-- ══ FOOTER LEGAL ══ -->
+<div class="footer-legal">
+  <div class="fl-links">
+    <a href="#">Conditions of Use</a>
+    <a href="#">Privacy Notice</a>
+    <a href="#">Consumer Health Data Privacy Disclosure</a>
+    <a href="#">Your Ads Privacy Choices</a>
+    <span class="fl-privacy-icon">CA</span>
+  </div>
+  <div class="fl-copyright">© 1996-2026, Amazon.com, Inc. or its affiliates</div>
+</div>
+</body>
+</html>
